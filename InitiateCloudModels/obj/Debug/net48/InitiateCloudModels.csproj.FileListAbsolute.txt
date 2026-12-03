@@ -1,0 +1,9 @@
+C:\_Dev\InitiateCloudModels\bin\Debug\net48\InitiateCloudModels.dll
+C:\_Dev\InitiateCloudModels\bin\Debug\net48\InitiateCloudModels.pdb
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.csproj.AssemblyReference.cache
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.AssemblyInfoInputs.cache
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.AssemblyInfo.cs
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.csproj.CoreCompileInputs.cache
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.dll
+C:\_Dev\InitiateCloudModels\obj\Debug\net48\InitiateCloudModels.pdb

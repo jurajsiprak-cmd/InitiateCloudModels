@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Initiate Cloud Models</Name>
+    <Assembly>C:\RevitAddins\InitiateCloudModels\InitiateCloudModels.dll</Assembly>
+    <FullClassName>InitiateCloudModels.App</FullClassName>
+    <ClientId>a1b2c3d4-e5f6-7890-abcd-ef1234567890</ClientId>
+    <VendorId>CustomTools</VendorId>
+    <VendorDescription>Custom Revit Tools</VendorDescription>
+  </AddIn>
+</RevitAddIns>
